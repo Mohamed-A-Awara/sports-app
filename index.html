@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <link rel="stylesheet" href="styles.css">
+    <title>Apex Arena | Ultimate Sports Hub</title>
+    <!-- Google Fonts & simple reset -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="container">
+            <div class="navbar">
+                <div class="logo">
+                    <h1>⚡ APEX ARENA</h1>
+                    <span>Where legends rise</span>
+                </div>
+                <button class="menu-toggle" id="mobileMenuBtn" aria-label="Menu">☰</button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#sports" class="nav-link">Sports</a></li>
+                    <li><a href="#stats" class="nav-link">Records</a></li>
+                    <li><a href="#gallery" class="nav-link">Moments</a></li>
+                    <li><a href="#contact" class="nav-link">Connect</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- SECTION 1: HERO / HOME -->
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <h2>Fuel Your Passion.<br>Embrace The Game.</h2>
+                <p>From extreme athleticism to timeless rivalries — dive into the world’s most thrilling sports
+                    coverage. News, stats, and iconic moments.</p>
+                <a href="#sports" class="btn">Explore now →</a>
+            </div>
+        </section>
+
+        <!-- SECTION 2: FEATURED SPORTS -->
+        <section id="sports">
+            <div class="container">
+                <h2 class="section-title">🏆 Premier Disciplines</h2>
+                <div class="cards-grid">
+                    <div class="card">
+                        <div class="card-img"
+                            style="background-image: linear-gradient(120deg, #1e3c72, #2b4c7c), url('https://placehold.co/600x400/1e3c72/white?text=Basketball'); background-blend-mode: overlay;">
+                        </div>
+                        <div class="card-content">
+                            <h3>🏀 Basketball</h3>
+                            <p>High-flying dunks, buzzer-beaters, and pure intensity. NBA & EuroLeague updates, player
+                                spotlights.</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img"
+                            style="background-image: linear-gradient(120deg, #1f5e3a, #2d7a48), url('https://placehold.co/600x400/1f5e3a/white?text=Soccer'); background-blend-mode: overlay;">
+                        </div>
+                        <div class="card-content">
+                            <h3>⚽ Football (Soccer)</h3>
+                            <p>Global phenomenon – Champions League, World Cup, and rising stars. Tactics, drama, and
+                                glory.</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img"
+                            style="background-image: linear-gradient(120deg, #b5651e, #d47c2c), url('https://placehold.co/600x400/b5651e/white?text=Tennis'); background-blend-mode: overlay;">
+                        </div>
+                        <div class="card-content">
+                            <h3>🎾 Tennis</h3>
+                            <p>Grand Slam classics, rivalries & mental grit. Follow ATP & WTA tours, exclusive
+                                interviews.</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-img"
+                            style="background-image: linear-gradient(120deg, #4a2f6d, #6a4c93), url('https://placehold.co/600x400/4a2f6d/white?text=Motorsport'); background-blend-mode: overlay;">
+                        </div>
+                        <div class="card-content">
+                            <h3>🏎️ Motorsport</h3>
+                            <p>Formula 1, MotoGP, and electric revolution. Speed, engineering, and pure adrenaline.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: STATS / RECORDS -->
+        <section id="stats">
+            <div class="container">
+                <h2 class="section-title">📊 Legendary Records</h2>
+                <div class="stats-container">
+                    <div class="stat-item">
+                        <div class="stat-number">100+</div>
+                        <div class="stat-label">World Titles</div>
+                        <p style="margin-top: 8px;">Across 30+ federations</p>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">2.5B</div>
+                        <div class="stat-label">Global Fans</div>
+                        <p style="margin-top: 8px;">Football community reach</p>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">38</div>
+                        <div class="stat-label">Olympic Records</div>
+                        <p style="margin-top: 8px;">broken in 2024 season</p>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">1,200+</div>
+                        <div class="stat-label">Live Events</div>
+                        <p style="margin-top: 8px;">Covered annually</p>
+                    </div>
+                </div>
+                <p style="text-align: center; margin-top: 24px; font-weight: 500;">⚡ Data reflects the passion of
+                    millions — records are meant to be shattered.</p>
+            </div>
+        </section>
+
+        <!-- SECTION 4: GALLERY / MOMENTS -->
+        <section id="gallery">
+            <div class="container">
+                <h2 class="section-title">📸 Iconic Moments</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="https://picsum.photos/id/26/400/300" alt="Sports action soccer stadium">
+                        <div class="gallery-caption">🏆 Champions League Final euphoria</div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://picsum.photos/id/29/400/300" alt="Basketball slam dunk">
+                        <div class="gallery-caption">🔥 Posterizing dunk – Finals Game 7</div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://picsum.photos/id/163/400/300" alt="Tennis rally">
+                        <div class="gallery-caption">🎾 Epic 5-set thriller at Wimbledon</div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://picsum.photos/id/60/400/300" alt="Race car">
+                        <div class="gallery-caption">🏁 F1 photo finish, new champion</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: CONTACT / NEWSLETTER & CONNECT -->
+        <section id="contact">
+            <div class="container">
+                <h2 class="section-title">✉️ Join The Arena</h2>
+                <div class="contact-form">
+                    <form id="sportsForm" action="#" method="post">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Full name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Email address" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Tell us your favorite sport / message for the team..."></textarea>
+                        </div>
+                        <div style="text-align: center;">
+                            <button type="submit" class="btn btn-submit">Subscribe & Connect →</button>
+                        </div>
+                        <p style="margin-top: 1rem; font-size: 0.8rem; text-align: center;">Get exclusive updates,
+                            athlete interviews & event tickets.</p>
+                    </form>
+                    <div id="formFeedback" style="margin-top: 18px; text-align: center; font-weight: 500;"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2025 Apex Arena — Fueled by athletes, fans, and fearless spirit. All imagery used for inspirational
+                purposes.</p>
+            <p style="margin-top: 10px;">🏅 #BeyondLimits | Follow us on social channels</p>
+        </div>
+    </footer>
+
+    <script>
+        (function () {
+            // Mobile menu toggle
+            const toggleBtn = document.getElementById('mobileMenuBtn');
+            const navList = document.getElementById('navLinks');
+            if (toggleBtn && navList) {
+                toggleBtn.addEventListener('click', () => {
+                    navList.classList.toggle('show');
+                });
+            }
+
+            // Smooth scroll + active link highlighting based on scroll + close mobile menu on link click
+            const navLinks = document.querySelectorAll('.nav-link');
+            const sections = document.querySelectorAll('section');
+
+            function removeActiveClasses() {
+                navLinks.forEach(link => link.classList.remove('active'));
+            }
+
+            function setActiveBasedOnScroll() {
+                let current = '';
+                const scrollPos = window.scrollY + 120; // offset for header
+
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    const sectionHeight = section.offsetHeight;
+                    if (scrollPos >= sectionTop && scrollPos < sectionTop + sectionHeight) {
+                        current = section.getAttribute('id');
+                    }
+                });
+
+                if (current) {
+                    removeActiveClasses();
+                    const activeLink = document.querySelector(`.nav-link[href="#${current}"]`);
+                    if (activeLink) activeLink.classList.add('active');
+                } else {
+                    // if none, maybe home
+                    if (window.scrollY < 50) {
+                        removeActiveClasses();
+                        const homeLink = document.querySelector('.nav-link[href="#home"]');
+                        if (homeLink) homeLink.classList.add('active');
+                    }
+                }
+            }
+
+            window.addEventListener('scroll', setActiveBasedOnScroll);
+            window.addEventListener('load', setActiveBasedOnScroll);
+
+            // Smooth scroll for nav clicks (prevent default and scroll)
+            navLinks.forEach(link => {
+                link.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href').substring(1); // remove #
+                    const targetSection = document.getElementById(targetId);
+                    if (targetSection) {
+                        targetSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                        // update active class manually for immediate feedback
+                        removeActiveClasses();
+                        this.classList.add('active');
+                        // close mobile menu if open
+                        if (navList.classList.contains('show')) {
+                            navList.classList.remove('show');
+                        }
+                    }
+                });
+            });
+
+            // small tweak: hero button also smooth scroll to #sports
+            const exploreBtn = document.querySelector('.hero .btn');
+            if (exploreBtn && exploreBtn.getAttribute('href') === '#sports') {
+                exploreBtn.addEventListener('click', function (ev) {
+                    ev.preventDefault();
+                    const sportsSection = document.getElementById('sports');
+                    if (sportsSection) sportsSection.scrollIntoView({ behavior: 'smooth' });
+                    // update active link
+                    removeActiveClasses();
+                    const sportsLink = document.querySelector('.nav-link[href="#sports"]');
+                    if (sportsLink) sportsLink.classList.add('active');
+                });
+            }
+
+            // contact form dummy submission with sweet feedback (no actual server)
+            const contactForm = document.getElementById('sportsForm');
+            const feedbackDiv = document.getElementById('formFeedback');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function (event) {
+                    event.preventDefault();
+                    const nameInput = document.getElementById('name');
+                    const emailInput = document.getElementById('email');
+                    const nameVal = nameInput ? nameInput.value.trim() : '';
+                    const emailVal = emailInput ? emailInput.value.trim() : '';
+                    if (!nameVal || !emailVal) {
+                        feedbackDiv.innerHTML = '<span style="color:#e55a3b;">⚠️ Please fill in name and email to join.</span>';
+                        return;
+                    }
+                    if (!emailVal.includes('@') || !emailVal.includes('.')) {
+                        feedbackDiv.innerHTML = '<span style="color:#e55a3b;">📧 Provide a valid email address.</span>';
+                        return;
+                    }
+                    feedbackDiv.innerHTML = '<span style="color:#2c7a4a;">✅ Thanks ' + nameVal + '! You\'re now part of Apex Arena. Watch for the best sports content 🔥</span>';
+                    contactForm.reset();
+                    setTimeout(() => {
+                        feedbackDiv.innerHTML = '';
+                    }, 4000);
+                });
+            }
+
+            // small fix: if any card or gallery uses placeholder bg but text overlay, we use generated images from picsum (already)
+            // also add active state for home when page loads with hash none
+            if (window.location.hash === '') {
+                window.addEventListener('load', () => {
+                    if (window.scrollY < 50) {
+                        removeActiveClasses();
+                        const homeLink = document.querySelector('.nav-link[href="#home"]');
+                        if (homeLink) homeLink.classList.add('active');
+                    }
+                });
+            }
+        })();
+    </script>
+</body>
+
+</html>
